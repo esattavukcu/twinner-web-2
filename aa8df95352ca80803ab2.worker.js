@@ -81,11 +81,16 @@
 /******/
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 0);
+/******/ 	return __webpack_require__(__webpack_require__.s = "./node_modules/babel-loader/lib/index.js?!./node_modules/scratch-storage/src/FetchWorkerTool.worker.js");
 /******/ })
 /************************************************************************/
-/******/ ([
-/* 0 */
+/******/ ({
+
+/***/ "./node_modules/babel-loader/lib/index.js?!./node_modules/scratch-storage/src/FetchWorkerTool.worker.js":
+/*!************************************************************************************************************!*\
+  !*** ./node_modules/babel-loader/lib??ref--4!./node_modules/scratch-storage/src/FetchWorkerTool.worker.js ***!
+  \************************************************************************************************************/
+/*! no static exports found */
 /***/ (function(module, exports) {
 
 /* eslint-env worker */
@@ -175,5 +180,6 @@ if (self.fetch) {
 }
 
 /***/ })
-/******/ ]);
-//# sourceMappingURL=8285978b52a53d01253f.worker.js.map
+
+/******/ });
+//# sourceMappingURL=aa8df95352ca80803ab2.worker.js.map
