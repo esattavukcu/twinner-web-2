@@ -826,7 +826,7 @@ var SharedDispatch = /*#__PURE__*/function () {
 
     /**
      * The next response ID to be used.
-     * @type {int}
+     * @type {number}
      */
     this.nextResponseId = 0;
   }
