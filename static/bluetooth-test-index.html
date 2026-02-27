@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bluetooth Test Tools - Twinner Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .tool-card {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            text-align: center;
+        }
+        .tool-card h3 {
+            color: #007bff;
+            margin-top: 0;
+        }
+        .tool-card p {
+            color: #6c757d;
+            margin-bottom: 20px;
+        }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 5px;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+        }
+        .btn-secondary:hover {
+            background-color: #545b62;
+        }
+        .status {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 20px 0;
+            color: #0c5460;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔵 Bluetooth Test Tools - Twinner Web</h1>
+        
+        <div class="status">
+            <strong>📋 Available Tools:</strong> Choose from the tools below to test and debug Bluetooth connectivity.
+        </div>
+
+        <div class="tool-card">
+            <h3>🔧 Bluetooth Test Suite</h3>
+            <p>Comprehensive Bluetooth testing tool with performance metrics and test scenarios.</p>
+            <a href="bluetooth-test.html" class="btn">Open Bluetooth Test</a>
+        </div>
+
+        <div class="tool-card">
+            <h3>📚 Documentation</h3>
+            <p>Setup guides and troubleshooting information for Bluetooth testing.</p>
+            <a href="chrome-flags-guide.md" class="btn btn-secondary" target="_blank">Chrome Flags Guide</a>
+        </div>
+
+        <div class="tool-card">
+            <h3>🔗 Quick Links</h3>
+            <p>Direct access to main application and other tools.</p>
+            <a href="/" class="btn btn-secondary">Main Application</a>
+            <a href="/playground/" class="btn btn-secondary">Playground</a>
+        </div>
+
+        <div class="status">
+            <strong>ℹ️ Information:</strong>
+            <ul>
+                <li>Make sure you're using Chrome 56+ or Edge 79+ for Bluetooth support</li>
+                <li>Enable Chrome flags for Web Bluetooth API</li>
+                <li>Use HTTPS or localhost for secure context</li>
+                <li>Check the documentation for detailed setup instructions</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
